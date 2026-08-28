@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechLycée.tn — Cours, résumés, devoirs et Arduino pour collège &amp; lycée</title>
+  <meta name="description" content="Plateforme tunisienne de cours, résumés, devoirs et séries corrigées pour le collège et le lycée, avec un espace dédié à l'apprentissage de l'Arduino.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Barre d'annonce -->
+  <div class="topbar">
+    <p>🇹🇳 Ressources gratuites pour tous les élèves tunisiens — Collège &amp; Lycée</p>
+  </div>
+
+  <!-- En-tête / Navigation -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span class="logo-text">Tech<strong>Lycée</strong><span class="logo-dot">.tn</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#cours">Cours</a>
+        <a href="#resumes">Résumés</a>
+        <a href="#devoirs">Devoirs</a>
+        <a href="#series">Séries corrigées</a>
+        <a href="#arduino" class="nav-highlight">Arduino</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" class="btn btn-ghost">Connexion</a>
+        <a href="#" class="btn btn-primary">Créer un compte</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="eyebrow">Collège • Lycée • Bac</span>
+          <h1>Réussis ton année avec des ressources claires, <span class="highlight">100% tunisiennes</span></h1>
+          <p class="hero-sub">
+            Cours, résumés, devoirs et séries corrigées classés par niveau et par matière,
+            plus un espace complet pour apprendre l'<strong>Arduino</strong> pas à pas.
+          </p>
+
+          <form class="hero-search" role="search" aria-label="Recherche de ressources">
+            <select aria-label="Choisir le niveau">
+              <option value="">Tous les niveaux</option>
+              <optgroup label="Collège">
+                <option>7ème année</option>
+                <option>8ème année</option>
+                <option>9ème année</option>
+              </optgroup>
+              <optgroup label="Lycée">
+                <option>1ère année</option>
+                <option>2ème année (Sciences / Éco / Lettres / Tech / Info)</option>
+                <option>3ème année</option>
+                <option>4ème année — Bac</option>
+              </optgroup>
+            </select>
+            <input type="search" placeholder="Cherche une matière, un chapitre, « Arduino »…">
+            <button type="submit" class="btn btn-primary">Rechercher</button>
+          </form>
+
+          <div class="hero-tags">
+            <span>Recherches populaires :</span>
+            <a href="#">Maths 9ème</a>
+            <a href="#">Physique Bac</a>
+            <a href="#arduino">Arduino débutant</a>
+            <a href="#series">Séries Bac Info</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card card-float-1">
+            <span class="chip chip-green">Corrigé ✓</span>
+            <p>Devoir de contrôle n°2 — Maths</p>
+            <span class="muted">4ème Sciences</span>
+          </div>
+          <div class="hero-card card-float-2">
+            <span class="chip chip-orange">Arduino</span>
+            <p>Feu tricolore avec capteur</p>
+            <span class="muted">Projet niveau débutant</span>
+          </div>
+          <div class="board-illustration">
+            <svg viewBox="0 0 320 220" role="img" aria-label="Carte Arduino illustrée">
+              <rect x="10" y="10" width="300" height="200" rx="16" fill="#0e2f3a"/>
+              <rect x="30" y="30" width="120" height="80" rx="8" fill="#0d3b4a"/>
+              <circle cx="90" cy="70" r="26" fill="#1f6f8b"/>
+              <g fill="#7fe0c9">
+                <circle cx="40" cy="150" r="6"/><circle cx="60" cy="150" r="6"/>
+                <circle cx="80" cy="150" r="6"/><circle cx="100" cy="150" r="6"/>
+                <circle cx="120" cy="150" r="6"/><circle cx="140" cy="150" r="6"/>
+                <circle cx="160" cy="150" r="6"/><circle cx="180" cy="150" r="6"/>
+              </g>
+              <rect x="190" y="30" width="100" height="150" rx="8" fill="#0d3b4a"/>
+              <rect x="205" y="45" width="70" height="20" rx="3" fill="#7fe0c9"/>
+              <rect x="205" y="75" width="70" height="8" rx="2" fill="#f2b25c"/>
+              <rect x="205" y="90" width="70" height="8" rx="2" fill="#f2b25c"/>
+              <rect x="205" y="105" width="70" height="8" rx="2" fill="#f2b25c"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><strong>1 200+</strong><span>Cours &amp; résumés</span></div>
+        <div class="stat"><strong>800+</strong><span>Devoirs &amp; séries corrigées</span></div>
+        <div class="stat"><strong>50+</strong><span>Tutoriels Arduino</span></div>
+        <div class="stat"><strong>24</strong><span>Gouvernorats couverts</span></div>
+      </div>
+    </section>
+
+    <!-- NIVEAUX -->
+    <section class="levels container" aria-label="Choisir un niveau">
+      <h2 class="section-title">Choisis ton niveau</h2>
+      <div class="levels-grid">
+        <a class="level-card" href="#cours"><span class="level-badge">Collège</span><h3>7ème, 8ème, 9ème</h3><p>Toutes les matières du cycle préparatoire</p></a>
+        <a class="level-card" href="#cours"><span class="level-badge">Lycée</span><h3>1ère &amp; 2ème année</h3><p>Tronc commun et sections</p></a>
+        <a class="level-card" href="#cours"><span class="level-badge">Lycée</span><h3>3ème année</h3><p>Sciences, Éco, Lettres, Tech, Info</p></a>
+        <a class="level-card featured" href="#series"><span class="level-badge">Bac</span><h3>4ème année</h3><p>Révisions &amp; séries corrigées Bac</p></a>
+      </div>
+    </section>
+
+    <!-- COURS -->
+    <section id="cours" class="section container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Cours par matière</h2>
+          <p class="section-sub">Des cours complets, clairs et conformes au programme officiel tunisien.</p>
+        </div>
+        <a href="#" class="link-more">Voir toutes les matières →</a>
+      </div>
+
+      <div class="subject-grid">
+        <a href="#" class="subject-card"><span class="subject-icon">📐</span><h3>Mathématiques</h3><span class="muted">Collège &amp; Lycée</span></a>
+        <a href="#" class="subject-card"><span class="subject-icon">🧪</span><h3>Physique-Chimie</h3><span class="muted">Collège &amp; Lycée</span></a>
+        <a href="#" class="subject-card"><span class="subject-icon">🧬</span><h3>Sciences de la Vie</h3><span class="muted">SVT</span></a>
+        <a href="#" class="subject-card"><span class="subject-icon">💻</span><h3>Informatique</h3><span class="muted">Algorithmes, Python…</span></a>
+        <a href="#" class="subject-card"><span class="subject-icon">🇫🇷</span><h3>Français</h3><span class="muted">Collège &amp; Lycée</span></a>
+        <a href="#" class="subject-card"><span class="subject-icon">🇬🇧</span><h3>Anglais</h3><span class="muted">Collège &amp; Lycée</span></a>
+        <a href="#" class="subject-card"><span class="subject-icon">🕌</span><h3>Arabe &amp; Islamique</h3><span class="muted">Collège &amp; Lycée</span></a>
+        <a href="#" class="subject-card"><span class="subject-icon">⚙️</span><h3>Technologie</h3><span class="muted">Section Technique</span></a>
+      </div>
+    </section>
+
+    <!-- RESUMES -->
+    <section id="resumes" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Résumés de cours</h2>
+            <p class="section-sub">L'essentiel de chaque chapitre, en fiches synthétiques prêtes pour la révision.</p>
+          </div>
+          <a href="#" class="link-more">Tous les résumés →</a>
+        </div>
+
+        <div class="resource-grid">
+          <article class="resource-card">
+            <span class="tag tag-blue">Résumé</span>
+            <h3>Les suites numériques</h3>
+            <p>Maths — 4ème Sciences · Chapitre 2</p>
+            <div class="resource-meta"><span>📄 6 pages</span><span>⬇ 3.2k</span></div>
+          </article>
+          <article class="resource-card">
+            <span class="tag tag-blue">Résumé</span>
+            <h3>La mécanique du point</h3>
+            <p>Physique — 3ème année · Chapitre 4</p>
+            <div class="resource-meta"><span>📄 8 pages</span><span>⬇ 2.7k</span></div>
+          </article>
+          <article class="resource-card">
+            <span class="tag tag-blue">Résumé</span>
+            <h3>La génétique et l'hérédité</h3>
+            <p>SVT — 9ème année · Chapitre 3</p>
+            <div class="resource-meta"><span>📄 5 pages</span><span>⬇ 1.9k</span></div>
+          </article>
+          <article class="resource-card">
+            <span class="tag tag-blue">Résumé</span>
+            <h3>Les structures de données</h3>
+            <p>Informatique — Bac Info · Chapitre 1</p>
+            <div class="resource-meta"><span>📄 7 pages</span><span>⬇ 2.1k</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEVOIRS -->
+    <section id="devoirs" class="section container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Devoirs</h2>
+          <p class="section-sub">Devoirs de contrôle et de synthèse, classés par établissement et par trimestre.</p>
+        </div>
+        <a href="#" class="link-more">Tous les devoirs →</a>
+      </div>
+
+      <div class="resource-grid">
+        <article class="resource-card">
+          <span class="tag tag-purple">Devoir de contrôle</span>
+          <h3>Devoir de contrôle n°1 — Maths</h3>
+          <p>8ème année · Trimestre 1</p>
+          <div class="resource-meta"><span>📝 Sujet</span><span>⬇ 4.5k</span></div>
+        </article>
+        <article class="resource-card">
+          <span class="tag tag-purple">Devoir de synthèse</span>
+          <h3>Devoir de synthèse n°2 — Physique</h3>
+          <p>2ème année · Trimestre 2</p>
+          <div class="resource-meta"><span>📝 Sujet</span><span>⬇ 3.1k</span></div>
+        </article>
+        <article class="resource-card">
+          <span class="tag tag-purple">Devoir de contrôle</span>
+          <h3>Devoir de contrôle n°3 — Anglais</h3>
+          <p>1ère année · Trimestre 3</p>
+          <div class="resource-meta"><span>📝 Sujet</span><span>⬇ 1.4k</span></div>
+        </article>
+        <article class="resource-card">
+          <span class="tag tag-purple">Devoir maison</span>
+          <h3>Devoir maison — Algorithmique</h3>
+          <p>3ème Info · Trimestre 1</p>
+          <div class="resource-meta"><span>📝 Sujet</span><span>⬇ 980</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERIES CORRIGEES -->
+    <section id="series" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Séries d'exercices corrigées</h2>
+            <p class="section-sub">Entraîne-toi avec des corrections détaillées, étape par étape.</p>
+          </div>
+          <a href="#" class="link-more">Toutes les séries →</a>
+        </div>
+
+        <div class="resource-grid">
+          <article class="resource-card">
+            <span class="tag tag-green">Corrigé ✓</span>
+            <h3>Série n°4 — Fonctions numériques</h3>
+            <p>Maths — 3ème Sciences</p>
+            <div class="resource-meta"><span>✅ Corrigé complet</span><span>⬇ 5.6k</span></div>
+          </article>
+          <article class="resource-card">
+            <span class="tag tag-green">Corrigé ✓</span>
+            <h3>Série n°2 — Électricité</h3>
+            <p>Physique — 9ème année</p>
+            <div class="resource-meta"><span>✅ Corrigé complet</span><span>⬇ 3.9k</span></div>
+          </article>
+          <article class="resource-card">
+            <span class="tag tag-green">Corrigé ✓</span>
+            <h3>Série n°1 — Grammaire &amp; conjugaison</h3>
+            <p>Français — 7ème année</p>
+            <div class="resource-meta"><span>✅ Corrigé complet</span><span>⬇ 2.2k</span></div>
+          </article>
+          <article class="resource-card">
+            <span class="tag tag-green">Corrigé ✓</span>
+            <h3>Série Bac — Probabilités</h3>
+            <p>Maths — 4ème année</p>
+            <div class="resource-meta"><span>✅ Corrigé complet</span><span>⬇ 7.8k</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARDUINO -->
+    <section id="arduino" class="arduino-section">
+      <div class="container arduino-inner">
+        <div class="arduino-intro">
+          <span class="eyebrow eyebrow-light">Espace dédié</span>
+          <h2>Apprends l'<span class="highlight-light">Arduino</span> de zéro, en arabe et en français</h2>
+          <p>
+            Une filière complète pour découvrir l'électronique et la programmation embarquée :
+            composants, montages, code C/C++ et projets concrets à réaliser chez toi ou en club scientifique.
+          </p>
+          <div class="arduino-actions">
+            <a href="#" class="btn btn-primary btn-lg">Commencer le parcours Arduino</a>
+            <a href="#" class="btn btn-outline btn-lg">Voir tous les projets</a>
+          </div>
+        </div>
+
+        <div class="arduino-path">
+          <div class="path-step">
+            <span class="path-num">01</span>
+            <h3>Initiation</h3>
+            <p>C'est quoi une carte Arduino ? Installation de l'IDE, premier programme « Blink ».</p>
+          </div>
+          <div class="path-step">
+            <span class="path-num">02</span>
+            <h3>Composants &amp; capteurs</h3>
+            <p>LED, boutons, capteurs de température, ultrason, photorésistance…</p>
+          </div>
+          <div class="path-step">
+            <span class="path-num">03</span>
+            <h3>Programmation C/C++</h3>
+            <p>Variables, boucles, fonctions et bibliothèques appliquées à l'Arduino.</p>
+          </div>
+          <div class="path-step">
+            <span class="path-num">04</span>
+            <h3>Projets guidés</h3>
+            <p>Feu tricolore, station météo, robot suiveur de ligne, système d'alarme.</p>
+          </div>
+        </div>
+
+        <div class="arduino-projects">
+          <article class="project-card">
+            <span class="project-level">Débutant</span>
+            <h3>🚦 Feu tricolore intelligent</h3>
+            <p>Simule un carrefour avec 3 LED et une temporisation programmée.</p>
+          </article>
+          <article class="project-card">
+            <span class="project-level">Intermédiaire</span>
+            <h3>🌡️ Station météo connectée</h3>
+            <p>Mesure température et humidité et affiche les résultats sur écran LCD.</p>
+          </article>
+          <article class="project-card">
+            <span class="project-level">Avancé</span>
+            <h3>🤖 Robot suiveur de ligne</h3>
+            <p>Utilise des capteurs infrarouges pour suivre un tracé automatiquement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- POURQUOI NOUS -->
+    <section class="section container why">
+      <h2 class="section-title center">Pourquoi choisir TechLycée.tn ?</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <span class="why-icon">🎯</span>
+          <h3>Programme officiel</h3>
+          <p>Toutes les ressources suivent le programme du Ministère de l'Éducation tunisien.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">🆓</span>
+          <h3>100% gratuit</h3>
+          <p>L'essentiel des cours, résumés et devoirs est accessible sans frais.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">🔌</span>
+          <h3>Arduino inclus</h3>
+          <p>Une filière technologique unique pour apprendre l'électronique dès le lycée.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">👥</span>
+          <h3>Par des enseignants</h3>
+          <p>Contenus créés et vérifiés par des professeurs tunisiens expérimentés.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Ne rate aucune nouvelle ressource</h2>
+          <p>Reçois les derniers cours, devoirs et projets Arduino directement par e-mail.</p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Ton adresse e-mail" required aria-label="Adresse e-mail">
+          <button type="submit" class="btn btn-primary">S'abonner</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <span class="logo-mark">&lt;/&gt;</span>
+          <span class="logo-text">Tech<strong>Lycée</strong><span class="logo-dot">.tn</span></span>
+        </a>
+        <p>La plateforme tunisienne des collégiens et lycéens : cours, résumés, devoirs, séries corrigées et Arduino.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <a href="#cours">Cours</a>
+        <a href="#resumes">Résumés</a>
+        <a href="#devoirs">Devoirs</a>
+        <a href="#series">Séries corrigées</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Arduino</h4>
+        <a href="#arduino">Initiation</a>
+        <a href="#arduino">Composants &amp; capteurs</a>
+        <a href="#arduino">Projets guidés</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:contact@techlycee.tn">contact@techlycee.tn</a>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> TechLycée.tn — Fait avec ❤️ en Tunisie.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
